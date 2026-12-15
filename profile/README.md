@@ -1,0 +1,57 @@
+<p align="center">
+  <a href="https://github.com/moi-meta/moi"><img src="https://raw.githubusercontent.com/moi-meta/.github/main/profile/horizon.svg" width="100%" alt="moi — the mint pixel robot at sunrise over a mountain lake"></a>
+</p>
+
+<h3 align="center">Build Android and Windows apps in Scheme</h3>
+
+<p align="center">
+  <strong>moi</strong> is a reactive UI framework built with <strong>Chez Scheme</strong> and <strong>SDL3</strong>.<br>
+  Write your views and event handlers once. Edit them while the app runs.
+</p>
+
+<p align="center">
+  <a href="https://github.com/moi-meta/moi#installation"><strong>Get started</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moi-meta/moi">Source</a> &nbsp; · &nbsp;
+  <a href="https://moi-meta.github.io/moi-registry/">Packages</a>
+</p>
+
+## Made with moi
+
+<p align="center">
+  <a href="https://github.com/moi-meta/moi/tree/main/examples/daybreak"><img width="28%" src="https://raw.githubusercontent.com/moi-meta/moi/6d27ad5f802f24417720156534b18e1a553d5d98/docs/daybreak.png" alt="Daybreak showing today's tasks beneath a sunrise and a hot air balloon"></a>&nbsp;&nbsp;<a href="https://github.com/moi-meta/moi/tree/main/examples/sona"><img width="68%" src="https://raw.githubusercontent.com/moi-meta/moi/6d27ad5f802f24417720156534b18e1a553d5d98/docs/sona-windows.png" alt="Sona playing Afterglow with a vinyl record and a music library beside the player"></a>
+</p>
+
+- **[Daybreak](https://github.com/moi-meta/moi/tree/main/examples/daybreak)** · Plan your day, check off a task and watch the landscape fade from sunrise to starlight.
+- **[Sona](https://github.com/moi-meta/moi/tree/main/examples/sona)** · Browse a local music library, build a queue or settle in for a movie with subtitles.
+- **[Folio](https://github.com/moi-meta/moi/tree/main/examples/folio)** · Write offline and switch between English and Persian to see the layout mirror itself.
+
+## Behind the bounce
+
+Tap the robot in the [demo](https://github.com/moi-meta/moi/releases/latest) and it hops. The [tap handler](https://github.com/moi-meta/moi/blob/main/examples/demo/model.moi) sets `raised?` for 220 milliseconds. Drag the robot instead and it follows your finger.
+
+```scheme
+(def lift
+  (cond
+    [drag
+     (max -12
+       (min 32 (- (cdr drag))))]
+    [state.raised? 22]
+    [else 0]))
+```
+
+Try changing `22` to `32` in [the mascot view](https://github.com/moi-meta/moi/blob/main/examples/hello.moi#L163-L173) during a [live session](https://github.com/moi-meta/moi/blob/main/docs/development.md). On the next tap the robot jumps higher and keeps its tap count.
+
+## Packages
+
+| Package | What you can build |
+| --- | --- |
+| [moi-icons](https://github.com/moi-meta/moi-icons) | Navigation and playback controls with tintable SVG icons |
+| [moi-forms](https://github.com/moi-meta/moi-forms) | Forms with change tracking and validation for each field |
+| [moi-i18n](https://github.com/moi-meta/moi-i18n) | Multilingual interfaces with plural rules and right-to-left layouts |
+| [moi-test](https://github.com/moi-meta/moi-test) | Component tests that tap controls and compare screenshots |
+| [moi-charts](https://github.com/moi-meta/moi-charts) | Animated bars, lines and sparklines · Preview |
+| [moi-markdown](https://github.com/moi-meta/moi-markdown) | Markdown previews with headings, lists and code blocks · Preview |
+
+The SDK also includes three optional packages. Use [mpv](https://github.com/moi-meta/moi/tree/main/packages/mpv/1.0.0) for media playback, [spectrum](https://github.com/moi-meta/moi/tree/main/packages/spectrum/1.0.0) for color conversion and [swatches](https://github.com/moi-meta/moi/tree/main/packages/swatches/1.0.0) for interactive palettes.
+
+**[Explore the catalog](https://moi-meta.github.io/moi-registry/)** · [Publish a package](https://github.com/moi-meta/moi/blob/main/docs/plugins.md) · [See the roadmap](https://github.com/moi-meta/moi/blob/main/PLAN.md)
