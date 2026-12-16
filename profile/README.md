@@ -49,9 +49,11 @@ Try changing `22` to `32` in [the mascot view](https://github.com/moi-meta/moi/b
 | [moi-forms](https://github.com/moi-meta/moi-forms) | Forms with change tracking and validation for each field |
 | [moi-i18n](https://github.com/moi-meta/moi-i18n) | Multilingual interfaces with plural rules and right-to-left layouts |
 | [moi-test](https://github.com/moi-meta/moi-test) | Component tests that tap controls and compare screenshots |
-| [mpv](https://github.com/moi-meta/mpv) | Music and video players with audio and subtitle selection |
-| [spectrum](https://github.com/moi-meta/spectrum) | Color tools that convert hue, saturation and value to RGB |
-| [swatches](https://github.com/moi-meta/swatches) | Interactive palettes with keyboard focus and accessible color labels |
+| [moi-channels](https://github.com/moi-meta/moi-channels) | Cancellable workers, channels, pipelines and topic subscriptions |
+| [moi-sound](https://github.com/moi-meta/moi-sound) | Short sound effects with pitch, panning, groups and fades |
+| [moi-mpv](https://github.com/moi-meta/moi-mpv) | Music and video players with audio and subtitle selection |
+| [moi-spectrum](https://github.com/moi-meta/moi-spectrum) | Color tools that convert hue, saturation and value to RGB |
+| [moi-swatches](https://github.com/moi-meta/moi-swatches) | Interactive palettes with keyboard focus and accessible color labels |
 | [moi-charts](https://github.com/moi-meta/moi-charts) | Animated bars, lines and sparklines · Preview |
 | [moi-markdown](https://github.com/moi-meta/moi-markdown) | Markdown previews with headings, lists and code blocks · Preview |
 
