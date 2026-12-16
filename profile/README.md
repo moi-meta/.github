@@ -2,15 +2,17 @@
   <a href="https://github.com/moi-meta/moi"><img src="https://raw.githubusercontent.com/moi-meta/.github/main/profile/horizon.svg" width="100%" alt="moi — the mint pixel robot at sunrise over a mountain lake"></a>
 </p>
 
-<h3 align="center">Build Android and Windows apps in Scheme</h3>
+<h3 align="center">Build native apps with Chez Scheme and SDL3</h3>
 
 <p align="center">
-  <strong>moi</strong> is a reactive UI framework built with <strong>Chez Scheme</strong> and <strong>SDL3</strong>.<br>
-  Write your views and event handlers once. Edit them while the app runs.
+  Write reactive views and event handlers in <strong>moi</strong>. Edit the app while it runs, then compile it for distribution.<br>
+  Windows and Android · Desktop previews for Linux and macOS
 </p>
 
 <p align="center">
   <a href="https://github.com/moi-meta/moi#installation"><strong>Get started</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moi-meta/moi/tree/main/docs">Guides</a> &nbsp; · &nbsp;
+  <a href="https://github.com/moi-meta/moi/tree/main/examples">Examples</a> &nbsp; · &nbsp;
   <a href="https://github.com/moi-meta/moi">Source</a> &nbsp; · &nbsp;
   <a href="https://moi-meta.github.io/moi-registry/">Packages</a>
 </p>
@@ -24,6 +26,7 @@
 - **[Daybreak](https://github.com/moi-meta/moi/tree/main/examples/daybreak)** · Plan your day, check off a task and watch the landscape fade from sunrise to starlight.
 - **[Sona](https://github.com/moi-meta/moi/tree/main/examples/sona)** · Browse a local music library, build a queue or settle in for a movie with subtitles.
 - **[Folio](https://github.com/moi-meta/moi/tree/main/examples/folio)** · Write offline and switch between English and Persian to see the layout mirror itself.
+- **[Relay](https://github.com/moi-meta/moi/tree/main/examples/relay)** · Watch two workers send messages into a single UI event loop.
 
 ## Behind the bounce
 
@@ -43,6 +46,8 @@ Try changing `22` to `32` in [the mascot view](https://github.com/moi-meta/moi/b
 
 ## Packages
 
+Run `moi search` in the SDK, then `moi info moi-sound` to see supported targets and dependencies. Install with `moi add moi-sound` from a project. Each package has its own release history and license.
+
 | Package | What you can build |
 | --- | --- |
 | [moi-icons](https://github.com/moi-meta/moi-icons) | Navigation and playback controls with tintable SVG icons |
@@ -51,6 +56,8 @@ Try changing `22` to `32` in [the mascot view](https://github.com/moi-meta/moi/b
 | [moi-test](https://github.com/moi-meta/moi-test) | Component tests that tap controls and compare screenshots |
 | [moi-channels](https://github.com/moi-meta/moi-channels) | Cancellable workers, channels, pipelines and topic subscriptions |
 | [moi-sound](https://github.com/moi-meta/moi-sound) | Short sound effects with pitch, panning, groups and fades |
+| [moi-metadata](https://github.com/moi-meta/moi-metadata) | A library index with track tags and embedded album covers |
+| [moi-playback](https://github.com/moi-meta/moi-playback) | Audio and video controls using the OS player or a decoder plugin |
 | [moi-mpv](https://github.com/moi-meta/moi-mpv) | Music and video players with audio and subtitle selection |
 | [moi-spectrum](https://github.com/moi-meta/moi-spectrum) | Color tools that convert hue, saturation and value to RGB |
 | [moi-swatches](https://github.com/moi-meta/moi-swatches) | Interactive palettes with keyboard focus and accessible color labels |
