@@ -44,6 +44,8 @@ Tap the robot in the [demo](https://github.com/moi-meta/moi/releases/latest) and
 
 Try changing `22` to `32` in [the mascot view](https://github.com/moi-meta/moi/blob/main/examples/hello.moi#L163-L173) during a [live session](https://github.com/moi-meta/moi/blob/main/docs/development.md). On the next tap the robot jumps higher and keeps its tap count.
 
+Test a model and its view in the same file with [moi/test and moi/test/screen](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app), included in the SDK since 0.61.0.
+
 ## Packages
 
 Run `moi search` in the SDK, then `moi info moi-sound` to see supported targets and dependencies. Install with `moi add moi-sound` from a project. Each package has its own release history and license.
@@ -53,7 +55,6 @@ Run `moi search` in the SDK, then `moi info moi-sound` to see supported targets 
 | [moi-icons](https://github.com/moi-meta/moi-icons) | Navigation and playback controls with tintable SVG icons |
 | [moi-forms](https://github.com/moi-meta/moi-forms) | Forms with change tracking and validation for each field |
 | [moi-i18n](https://github.com/moi-meta/moi-i18n) | Multilingual interfaces with plural rules and right-to-left layouts |
-| [moi-test](https://github.com/moi-meta/moi-test) | Component tests that tap controls and compare screenshots |
 | [moi-channels](https://github.com/moi-meta/moi-channels) | Cancellable workers, channels, pipelines and topic subscriptions |
 | [moi-sound](https://github.com/moi-meta/moi-sound) | Short sound effects with pitch, panning, groups and fades |
 | [moi-metadata](https://github.com/moi-meta/moi-metadata) | A library index with track tags and embedded album covers |
